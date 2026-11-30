@@ -15,7 +15,7 @@
 """
 .. admonition:: Ackermann examples
 
-Example implementations for Ackermann's function.
+    Example implementations for Ackermann's function.
 
 """
 __all__ = ['ackermann_list']

@@ -34,10 +34,9 @@ def fibonacci() -> None:
 
         .. admonition:: Usage
 
-            ```console
-                $ fibonacci [-r] f1 f2 n``
+            .. code-block:: console
 
-            ```
+                $ fibonacci [-r] f1 f2 n
 
             where
 

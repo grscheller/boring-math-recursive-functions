@@ -4,7 +4,7 @@ build-backend = "flit_core.buildapi"
 
 [project]
 name = "boring-math-recursive-functions"
-version = "1.1.0"
+version = "5.0.0"
 description = "Recursive functions package."
 readme = "README.md"
 requires-python = ">=3.14"  # floor: PEP 649/749 deferred annotations — class-level self-reference NameErrors on <3.14
@@ -28,7 +28,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "pythonic-fp-iterables>=5.1.4",
+  "pythonic-fp-iterables>=6.0.0,<7",
 ]
 
 [project.scripts]
@@ -37,7 +37,7 @@ fibonacci = "boring_math.recursive_functions.cli.fibonacci_cli:fibonacci"
 
 [project.urls]
 Changelog = "https://github.com/grscheller/boring-math-recursive-functions/blob/main/CHANGELOG.md"
-Documentation ="https://grscheller.github.io/boring-math-recursive-functions/release/html/"
+Documentation = "https://grscheller.github.io/boring-math-recursive-functions"
 Homepage = "https://grscheller.github.io/boring-math/"
 Source = "https://github.com/grscheller/boring-math-recursive-functions"
 

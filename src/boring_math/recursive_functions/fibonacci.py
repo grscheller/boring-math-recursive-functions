@@ -15,7 +15,7 @@
 """
 .. admonition:: Fibonacci sequence
 
-Example implementation for Fibonacci sequences.
+    Example implementation for Fibonacci sequences.
 
 """
 

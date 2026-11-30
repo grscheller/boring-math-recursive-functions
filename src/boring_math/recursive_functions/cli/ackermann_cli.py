@@ -40,12 +40,11 @@ def ackermann_list_cli() -> None:
 
     .. admonition:: Usage
 
-        ```console
-            $ ackermann_list m n``
+        .. code-block:: console
 
-        ```
+            $ ackermann_list m n
 
-    .. note:
+    .. note::
 
         Ackermann's function becomes numerically intractable
         after m=4 n=1.
